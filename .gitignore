@@ -1,1 +1,7 @@
 athlete_events.csv
+# Python cache
+__pycache__/
+*.pyc
+# LibreOffice lock files
+.~lock.*
+.venv/
