@@ -50,6 +50,5 @@ The `m04` exercises need the file `athlete_events.csv`, placed in `m04/`. It is 
 
 ### How AI was used
 
-This README was drafted with Claude (Anthropic) from the source code and the subject.
-
-<!-- TODO (bkaras-g): the 42 subject asks how AI was used, for which tasks and which parts. Complete this section before merging. -->
+- AI was used as a teaching assistant. Apart from some rare boilerplate, the code was not generated with AI.
+- This README was drafted with Claude (Anthropic) from the source code and the subject.
